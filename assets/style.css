@@ -1,0 +1,1053 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    font-family: "TikTok Sans", sans-serif;
+    transition: 0.5s ease-in-out;
+    scroll-behavior: smooth;
+
+}
+
+body {
+    background-color: #111204;
+}
+
+p {
+    font-size: 18px;
+    color: white;
+    font-weight: 300;
+}
+
+nav a {
+    font-size: 16px;
+    color: white;
+}
+
+h1 {
+    font-size: 64px;
+    color: white;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.container1300 {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+/* cursor */
+body {
+    cursor: none; /* скрываем стандартный */
+}
+
+.cursor {
+    mix-blend-mode: difference; 
+}
+
+/* header */
+header .container {
+    padding: 30px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 120px;
+}
+
+.header_nav {
+    display: flex;
+
+    align-items: center;
+}
+
+.header_nav a {
+    width: 84px;
+    text-align: center;
+}
+
+.header_nav a:hover {
+    font-weight: 500;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.364);
+}
+
+.header_nav_box {
+    display: flex;
+    gap: 77px;
+}
+
+.btn {
+    padding: 13px 19px;
+    background-color: #B9FD50;
+    border: 1px solid #B9FD50;
+    color: #111204;
+    border-radius: 3px;
+    font-weight: 500;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: #B9FD50;
+}
+
+.holographic-card {
+    cursor: pointer;
+    max-width: 184px;
+    padding: 17px 40px;
+    background: rgb(185, 253, 80);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    border-radius: 3px;
+    transition: all 0.5s ease;
+}
+
+.holographic-card a {
+    color: #111204;
+}
+
+.holographic-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(0deg,
+            transparent,
+            transparent 30%,
+            rgba(255, 255, 255, 0.3));
+    transform: rotate(-45deg);
+    transition: all 0.5s ease;
+    opacity: 0;
+}
+
+.holographic-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgb(185, 253, 80, 0.4);
+}
+
+.holographic-card:hover::before {
+    opacity: 1;
+    transform: rotate(-45deg) translateY(100%);
+}
+
+/* banner */
+.banner .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    margin-top: 100px;
+}
+
+.blur-middle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 300px;
+    background: rgba(185, 253, 80, 0.2);
+    filter: blur(67.1833px);
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.blur-middle_consult {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 300px;
+    filter: blur(174px);
+    border-radius: 50%;
+    z-index: 1;
+    background: rgba(185, 253, 80, 0.2);
+}
+
+.star {
+    position: absolute;
+}
+
+.star1 {
+    right: 0%;
+    top: 8%;
+}
+
+.star2 {
+    left: 50%;
+    top: 90%;
+}
+
+.star3 {
+    left: 30%;
+    top: 80%;
+}
+
+.banner_txt {
+    width: 57%;
+}
+
+.banner_desc {
+    margin: 40px 0;
+    width: 60%;
+    font-weight: 300;
+}
+
+.btn_banner {
+    display: inline-block;
+}
+
+span {
+    color: #B9FD50;
+}
+
+/* для плавности параллакса */
+.star,
+.banner img[alt="banner"],
+.banner_txt {
+    transition: transform 0.3s ease-out;
+    will-change: transform;
+}
+
+/* stack */
+.stack {
+    margin-top: 60px;
+}
+
+/* Заголовок секции стека */
+.stack_title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.stack_title p {
+    font-weight: 700;
+    font-size: 15px;
+    transition: transform 0.5s ease-in-out; /* плавный переход */
+}
+
+.stack_title p:hover {
+    transform: scale(1.1); /* корректное увеличение */
+}
+
+.stack_title hr {
+    background-color: #B9FD50;
+    width: 50px;
+    height: 2px;
+    border: none; /* убираем стандартную рамку */
+}
+
+/* Контейнер с элементами стека */
+.stack_inner .container1300 {
+    margin-top: 36px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 33px 77px;
+    background-color: #222222;
+    border-radius: 22px;
+}
+
+/* Элементы стека */
+.stack_item {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.3s ease; /* плавное движение при наведении */
+}
+
+.stack_item:hover {
+    transform: scale(1.05); /* лёгкое увеличение при наведении */
+}
+
+.stack_item img {
+    width: 44px;
+    transition: transform 0.3s ease; /* плавное движение картинки */
+}
+
+.stack_item p {
+    font-size: 20px;
+    font-weight: 700;
+    transition: transform 0.3s ease; /* для плавного эффекта текста */
+}
+
+.stack_item:hover img,
+.stack_item:hover p {
+    transform: scale(1.1); /* картинка и текст слегка увеличиваются вместе */
+}
+
+/* === Общие улучшения === */
+.about {
+  margin-top: 120px;
+  perspective: 1000px; /* для 3D-эффектов */
+}
+
+.about_desc {
+  font-size: 16px;
+  color: #B9FD50;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.about_desc:hover {
+  color: #fff;
+}
+
+.about_box {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+/* === Заголовок и текст === */
+.about_title {
+  line-height: 58px;
+  font-size: 54px;
+  font-weight: 600;
+  max-width: 560px;
+  transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94), color 0.3s ease;
+  position: relative;
+}
+
+.about_title:hover {
+  transform: translateX(8px);
+  color: #B9FD50;
+}
+
+.about_right_txt {
+  max-width: 500px;
+  transition: transform 0.4s ease;
+}
+
+.about_right_txt p {
+  margin-bottom: 36px;
+  font-size: 24px;
+  font-weight: 300;
+  transition: transform 0.4s ease, color 0.3s ease;
+}
+
+.about_right_txt:hover p {
+  transform: translateX(6px);
+  color: #B9FD50;
+}
+
+/* === Кнопка с анимацией === */
+.btn.open-modal {
+  display: inline-block;
+  padding: 14px 32px;
+  background: linear-gradient(90deg, #111204, #33333300);
+  color: #B9FD50;
+  text-decoration: none;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  transition: color 0.3s ease;
+}
+
+.btn.open-modal::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(185, 253, 80, 0.2), transparent);
+  transition: left 0.6s ease;
+  z-index: -1;
+}
+
+.btn.open-modal:hover {
+  color: white;
+}
+
+.btn.open-modal:hover::before {
+  left: 100%;
+}
+
+/* === Steps Hover Effects === */
+.steps {
+  margin-top: 150px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 170px;
+  gap: 40px; /* добавим воздушности */
+}
+
+.step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  will-change: transform;
+}
+
+.step:hover {
+  transform: translateY(-12px) scale(1.02);
+  z-index: 10;
+}
+
+/* Иконка шага */
+.step img[src*="about/1.svg"],
+.step img[src*="about/2.svg"],
+.step img[src*="about/3.svg"] {
+  width: 93px;
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.3s ease;
+}
+
+.step:hover img {
+  transform: translateY(-8px) scale(1.08);
+  filter: drop-shadow(0 6px 12px rgba(185, 253, 80, 0.3));
+}
+
+/* Заголовок шага */
+.step h2 {
+  margin: 41px 0 21px 0;
+  color: white;
+  font-size: 26px;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.step:hover h2 {
+  color: #B9FD50;
+  transform: translateX(6px);
+}
+
+/* Акцентная линия под заголовком при наведении */
+.step h2::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #B9FD50;
+  transition: width 0.4s ease;
+}
+
+.step:hover h2::after {
+  width: 40px;
+}
+
+/* Текст шага */
+.step_desc {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.step_desc p {
+  font-weight: 300;
+  transition: color 0.3s ease;
+}
+
+.step:hover .step_desc {
+  transform: translateX(6px);
+}
+
+.step:hover .step_desc p {
+  color: #B9FD50;
+}
+
+/* Линия-стрелка — слегка "пульсирует" при наведении */
+.step_str {
+  position: absolute;
+  width: 324px !important;
+  top: 57px;
+  right: -71px;
+  z-index: -1;
+  opacity: 0.7;
+  transition: opacity 0.4s ease, transform 0.5s ease;
+}
+
+.step:hover .step_str {
+  opacity: 1;
+  transform: scaleX(1.03);
+}
+/* catalog */
+.catalog{
+      margin-top: -40px;   padding-top: 120px;
+  padding-bottom: 80px;position: relative;
+}
+
+/* Дополнительно: скруглённый верх у catalog для мягкости */
+.catalog .container::before {
+  content: '';
+  position: absolute;
+  top: -30px;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: #f9f9fb;
+  border-radius: 50% 50% 0 0;
+  z-index: -1;
+}
+
+.catalog,
+.faq {
+    background-color: white;
+    padding-top: 80px;
+}
+
+.catalog .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 150px;
+}
+
+.catalog .container h2,
+.faq .container h2 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.catalog_desc {
+    margin: 15px 0 40px 0;
+    color: rgba(17, 18, 4, 0.8);
+    text-align: center;
+    max-width: 462px;
+}
+
+.btn_catalog {
+    padding: 20px 30px;
+    border: 1px solid #111204;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 14px; cursor: pointer;
+}
+.btn_catalog:hover {
+  transform: scaleX(1.2);
+  box-shadow: 0 0 20px rgba(17, 18, 4, 0.5);
+}
+.btn_catalog img {
+    width: 24px;
+}
+
+.btn_catalog a {
+    color: #111204;
+}
+/* Вращение иконки  */
+.btn_catalog img {
+    animation: rotate-download 3s linear infinite;
+}
+
+/* Ключевые кадры для вращения */
+@keyframes rotate-download {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+  padding: 40px 0;
+  overflow: visible;
+  perspective: 1000px; /* создаёт 3D-контекст для плавности */
+}
+
+.gallery-item {
+  width: 340px;
+  height: 340px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transform-origin: center;
+  transform: translate(var(--shift-x, 0), var(--shift-y, 0));
+}
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    object-position: top;
+    transition: transform 0.4s ease; /* масштаб при hover */
+}
+
+.gallery-item:hover  {
+transform: translate(var(--shift-x, 0), var(--shift-y, 0)) scale(1.1) !important;
+  z-index: 10;
+}
+
+
+.gallery-item:nth-child(4n+2),
+.gallery-item:nth-child(4n+4) {
+    margin-top: -100px;
+}
+
+/* Плашка с инфо */
+.gallery-item .info {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    width: 100%;
+    padding: 30px;
+    background: #111204;
+    color: #fff;
+    text-align: left;
+    transition: bottom 0.4s ease;
+}
+
+.info a {
+    color: white;
+    font-size: 13px;
+}
+
+.info_a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.info_a img {
+    width: 20px;
+}
+
+.info_down {
+    display: flex;
+    justify-content: end;
+}
+
+.info_down a {
+    font-weight: 300;
+    font-size: 12px;
+}
+
+.info_down a:hover,
+.info_a a:hover {
+    opacity: 0.7;
+}
+
+.gallery-item .info p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+.gallery-item:hover {
+    transform: scale(1.4);
+    z-index: 5;
+}
+
+.gallery-item:hover .info {
+    bottom: 0;
+}
+
+.gallery-item:nth-child(4n+2),
+.gallery-item:nth-child(4n+4) {
+    margin-top: -100px;
+}
+
+/* Адаптивность */
+/* @media (max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-item {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1 / 1;
+    }
+
+    .gallery-item:nth-child(4n+2),
+    .gallery-item:nth-child(4n+4) {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+} */
+
+/* faq */
+.faq .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 300px;
+}
+
+.accordion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 27px;
+    max-width: 543px;
+}
+
+.accordion_item {
+    background-color: #111204;
+    border-radius: 20px;
+    padding: 30px;
+    width: 543px;
+}
+
+.accordion_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.accordion_header p {
+    font-weight: 500;
+}
+
+.accordion_header img {
+    cursor: pointer;
+}
+
+.accordion_content {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    padding-top: 0;
+    transition: all 0.4s ease;
+}
+
+.accordion_content.active {
+    max-height: 500px;
+    /* можно подогнать под твой контент */
+    opacity: 1;
+    padding-top: 20px;
+}
+
+.accordion_content p {
+    line-height: 30px;
+    font-weight: 300;
+    font-size: 16px;
+}
+
+.accordion_content p+p {
+    margin-top: 5px;
+}
+
+
+
+.accordion_header.active img {
+    transform: rotate(180deg);
+}
+
+/* consult */
+.consult {
+  position: absolute;
+  bottom: 320px;
+  left: 50%;
+  transform: translateX(-50%);
+  overflow: hidden;
+  opacity: 0; /* Изначально скрыт */
+  will-change: transform, opacity, scale;
+}
+
+.consult .container1300 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #1E2008;
+  border-radius: 35px;
+  padding: 60px 350px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.25);
+  transform-origin: center center;
+}
+
+
+
+.consult_title {
+    font-size: 64px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.consult_desc {
+    margin: 20px 0 50px 0;
+    max-width: 270px;
+    text-align: center;
+}
+
+.btn_consult {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.btn_consult a {
+    color: #111204;
+}
+
+
+/* footer */
+footer {
+    position: relative;
+}
+
+footer .container {
+    padding-top: 314px;
+}
+
+.footer_up {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 56px;
+}
+
+.footer_up_desc p {
+    font-size: 16px;
+    margin-top: 20px;
+    max-width: 311px;
+}
+
+.footer_up_contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.footer_up_socials img {
+    width: 24px;
+}
+
+.footer_up_contacts a {
+    color: white;
+}
+
+.footer_up_contacts a:hover {
+    opacity: 0.7;
+}
+
+.footer_up_contact {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.footer_up_socials {
+    display: flex;
+    gap: 24px;
+}
+
+footer .container hr {
+    background-color: #404040;
+    height: 1px;
+    max-width: 100%;
+}
+
+.footer_down {
+    padding: 30px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer_down p {
+    font-size: 16px;
+}
+
+.footer_nav {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.footer_nav a:hover {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.footer_item:hover {
+    opacity: 0.7;
+}
+
+.footer_up_socials img {
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+
+.footer_up_socials img:hover::before,
+.modal_img:hover::before {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #B9FD50;
+}
+
+.footer_up_socials img:hover,
+.modal_img:hover {
+    color: #B9FD50;
+    box-shadow: 0 0 5px #B9FD50;
+    text-shadow: 0 0 5px #B9FD50;
+}
+
+/* модалка */
+.modal_overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .35s ease;
+    z-index: 1000;
+}
+
+/* Активная модалка */
+.modal_overlay.active {
+    opacity: 1;
+    pointer-events: all;
+}
+
+/* Окно */
+.modal_window {
+    background: #111204;
+    box-shadow:
+        0px 4px 4px rgba(0, 0, 0, 0.29),
+        inset -14px 0px 0px 2px #B9FD50;
+    border-radius: 13px;
+    padding: 40px 50px;
+    width: 600px;
+    max-width: 90%;
+    color: #fff;
+    opacity: 0;
+    transform: translateY(-40px);
+    transition: opacity .35s ease, transform .35s ease;
+}
+
+.modal_overlay.active .modal_window {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Кнопка закрытия */
+.close-modal {
+    display: flex;
+    justify-content: end;
+}
+
+.close-modal img {
+    width: 30px;
+}
+
+.modal_window h2 {
+    font-weight: 500;
+}
+
+.close-modal img,
+.modal_img {
+    cursor: pointer;
+}
+
+.modal_img {
+    border-radius: 10px;
+}
+
+.modal_qrs {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.modal_qr {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.modal_qr img {
+    width: 200px;
+}
+
+.modal_qr p {
+    font-size: 16px;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.modal_contacts_box {
+    padding: 25px 0 25px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal_contacts_box a {
+    color: white;
+    font-weight: 300;
+}
+
+.modal_contacts_box a:hover {
+    opacity: 0.7;
+}
+
+.modal_img {
+    width: 60px;
+}
+
+.modal_contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+body {
+  cursor: none; /* скрываем стандартный */
+}
+
+/* сам курсор */
+.custom-cursor {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #B9FD50;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: transform 0.1s ease, width 0.2s ease, height 0.2s ease, background 0.3s ease;
+  z-index: 9999;
+  mix-blend-mode: difference; /* стильный эффект */
+}
+
+/* при наведении на интерактивные элементы */
+.custom-cursor.cursor-hover {
+  width: 40px;
+  height: 40px;
+  background: rgba(185, 253, 80, 0.2);
+  transform: translate(-50%, -50%) scale(1.3);
+}
